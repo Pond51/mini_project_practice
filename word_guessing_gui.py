@@ -10,7 +10,7 @@ guesses =''
 failes = 0
 
 
-def Guess_Word(event = None):
+def Guess_Word(event:"tk.Event" | Noun = None):
     global turns, guesses
 
     if turns <= 0 or "_"not in word_label.cget("text"):
